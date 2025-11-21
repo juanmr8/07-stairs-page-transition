@@ -1,26 +1,75 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+	--background: #f9f9f9;
+	--foreground: #1d1c1c;
+	--purple: #e186fb;
+	--purple-light: #f4d3fd;
+	--yellow: #feef50;
+	--yellow-light: #fbf6c2;
+	--cyan-light: #e0fffa;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--font-sans: var(--font-geist-sans);
+	--font-mono: var(--font-geist-mono);
+	--color-accent-purple: var(--purple);
+	--color-accent-purple-light: var(--purple-light);
+
+	/* Font Families */
+	--font-display: var(--font-display);
+	--font-mono: var(--font-mono);
+	--font-heading: var(--font-heading);
+	/* Fluid Typography System - Clamp Mode (Stable Scaling) */
+	/* These create utilities like: text-display-clamp, text-heading-clamp, etc. */
+	--text-display-clamp: clamp(4rem, 6vw + 1rem, 8rem);
+	--text-heading-clamp: clamp(2rem, 3vw + 0.5rem, 2.5rem);
+	--text-body-clamp: clamp(1rem, 0.5vw + 0.875rem, 1.25rem);
+	--text-small-clamp: clamp(0.875rem, 0.25vw + 0.8125rem, 1rem);
+
+	/* Fluid Typography System - Fluid Mode (Granular Precision) */
+	/* These create utilities like: text-display-fluid, text-heading-fluid, etc. */
+	--text-display-fluid: calc(5vw + 2rem);
+	--text-heading-fluid: calc(2.5vw + 1rem);
+	--text-body-fluid: calc(0.5vw + 0.875rem);
+	--text-small-fluid: calc(0.25vw + 0.75rem);
+
+	/* Spacing System - Clamp Mode (Stable Spacing) */
+	/* These create utilities like: p-xs-clamp, m-sm-clamp, gap-md-clamp, etc. */
+	--spacing-xs-clamp: clamp(0.5rem, 1vw, 1rem);
+	--spacing-sm-clamp: clamp(1rem, 2vw, 2rem);
+	--spacing-md-clamp: clamp(2rem, 4vw, 4rem);
+	--spacing-lg-clamp: clamp(3rem, 6vw, 6rem);
+	--spacing-xl-clamp: clamp(4rem, 8vw, 8rem);
+
+	/* Spacing System - Fluid Mode (Granular Precision) */
+	/* These create utilities like: p-xs-fluid, m-sm-fluid, gap-md-fluid, etc. */
+	--spacing-xs-fluid: calc(1vw + 0.25rem);
+	--spacing-sm-fluid: calc(2vw + 0.5rem);
+	--spacing-md-fluid: calc(4vw + 1rem);
+	--spacing-lg-fluid: calc(6vw + 1.5rem);
+	--spacing-xl-fluid: calc(8vw + 2rem);
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+	:root {
+		--background: #0a0a0a;
+		--foreground: #ededed;
+	}
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+	background: var(--background);
+	color: var(--foreground);
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+.column {
+	background-color: black;
+	color: white;
+	height: 100vh;
+	width: 100%;
+	transform: translateY(100%);
 }
