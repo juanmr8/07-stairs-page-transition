@@ -2,12 +2,12 @@
 
 :root {
 	--background: #f9f9f9;
-	--foreground: #1d1c1c;
+	--foreground: #181818;
 	--purple: #e186fb;
-	--purple-light: #f4d3fd;
+	--purple-light: #F4D3FD;
 	--yellow: #feef50;
 	--yellow-light: #fbf6c2;
-	--cyan-light: #e0fffa;
+	--cyan-light: #E0FFFA;
 }
 
 @theme inline {
@@ -15,9 +15,11 @@
 	--color-foreground: var(--foreground);
 	--font-sans: var(--font-geist-sans);
 	--font-mono: var(--font-geist-mono);
-	--color-accent-purple: var(--purple);
-	--color-accent-purple-light: var(--purple-light);
-
+	--color-purple: var(--purple);
+	--color-purple-light: var(--purple-light);
+	--color-yellow: var(--yellow);
+	--color-yellow-light: var(--yellow-light);
+	--color-cyan-light: var(--cyan-light);
 	/* Font Families */
 	--font-display: var(--font-display);
 	--font-mono: var(--font-mono);

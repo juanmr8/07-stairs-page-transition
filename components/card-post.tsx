@@ -1,3 +1,4 @@
+import Card from './card';
 import Tag from './tag';
 
 interface Tags {
@@ -16,19 +17,19 @@ function CardPost({
 }) {
 	const { time, exp, loc, peopleNeeded, signUps } = tags;
 	return (
-		<div className='m-2 w-fit rounded-md border-[2px] border-black bg-white p-2 shadow-[3px_4px_0px_0px_rgba(0,0,0,1)] ring-black'>
-			<p className='border-b pb-1 font-mono font-extrabold tracking-tighter'>
+		<Card>
+			<p className='border-b pb-1 font-mono text-[14px] font-extrabold tracking-tighter min-w-[fit-content] whitespace-nowrap'>
 				{heading}
 			</p>
 			<div className='flex gap-1'>
-				{time && <Tag type='time' value={time} />}
 				{exp && <Tag type='exp' value={exp.toString()} />}
+				{time && <Tag type='time' value={time} />}
 				{loc && <Tag type='loc' value={loc} />}
 				{peopleNeeded && signUps !== undefined && (
 					<Tag type='people' value={`${signUps}/${peopleNeeded}`} />
 				)}
 			</div>
-		</div>
+			</Card>
 	);
 }
 

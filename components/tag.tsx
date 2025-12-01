@@ -4,28 +4,33 @@ interface TagConfig {
 	bgColor: string;
 	icon: LucideIcon;
 	label?: string;
+	textColor: string;
 }
 
 const tagConfig: Record<string, TagConfig> = {
 	time: {
-		bgColor: 'bg-amber-50',
+		bgColor: 'bg-cyan-light',
 		icon: Clock,
 		label: 'Time',
+		textColor: 'text-gray-500',
 	},
 	exp: {
-		bgColor: 'bg-blue-50',
+		bgColor: 'bg-yellow-light',
 		icon: Star,
 		label: 'XP',
+		textColor: 'text-gray-500',
 	},
 	loc: {
-		bgColor: 'bg-green-50',
+		bgColor: 'bg-purple-light',
 		icon: MapPin,
 		label: 'Location',
+		textColor: 'text-gray-500',
 	},
 	people: {
-		bgColor: 'bg-purple-50',
+		bgColor: 'bg-foreground text-background font-[500] font-mono ',
 		icon: Users,
 		label: 'People',
+		textColor: 'text-background',
 	},
 };
 
@@ -43,9 +48,9 @@ export default function Tag({
 	const Icon = config.icon;
 
 	return (
-		<div className='flex gap-1'>
+		<div className='flex gap-1 min-w-[fit-content]'>
 			<p
-				className={`mt-1 rounded-md border ${config.bgColor} flex items-center gap-1 px-2 py-[2px] text-sm text-gray-500`}
+				className={`mt-1 rounded-md border ${config.bgColor} flex items-center gap-1 px-2 py-[2px] text-sm ${config.textColor}`}
 			>
 				<Icon className='h-3.5 w-3.5' />
 				<span>{value}</span>
