@@ -34,11 +34,11 @@ export function Providers({ children }: { children: React.ReactNode }) {
 		>
 			<main>{children}</main>
 			<div className='pointer-events-none fixed top-0 left-0 grid h-full w-full grid-cols-5'>
-				<div className='column'>1</div>
-				<div className='column'>2</div>
-				<div className='column'>3</div>
-				<div className='column'>4</div>
-				<div className='column'>5</div>
+				<div className='column'/>
+				<div className='column'/>
+				<div className='column'/>
+				<div className='column'/>
+				<div className='column'/>
 			</div>
 		</TransitionRouter>
 	);
