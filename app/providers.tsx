@@ -2,7 +2,6 @@
 
 import gsap from 'gsap';
 import { TransitionRouter } from 'next-transition-router';
-import { useRef } from 'react';
 
 export function Providers({ children }: { children: React.ReactNode }) {
 	return (

@@ -42,13 +42,6 @@ export default function Page() {
 				<TopSection />
 				<BottomSection />
 			</div>
-			{/* <TitleForm />
-			<Star />
-			<Items />
-			<Tags />
-			<Cash />
-			<Button type='primary' content='Browse Causes' />
-			<Button type='secondary' content='Sign Up' /> */}
 			<TransitionLink href='/demo' className=''>
 				Demo
 			</TransitionLink>
